@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Best IPTV</title>
+    <style>
+        body {
+            background: #000;
+            color: #ff0000;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            font-family: sans-serif;
+            overflow: hidden;
+        }
+        h1 {
+            font-size: 15vw;
+            text-align: center;
+            animation: shake 0.1s infinite;
+        }
+        @keyframes shake {
+            0% { transform: translate(2px, 1px) rotate(0deg); }
+            50% { transform: translate(-1px, -2px) rotate(-1deg); }
+            100% { transform: translate(1px, 2px) rotate(0deg); }
+        }
+    </style>
+</head>
+<body onclick="start()">
+
+    <h1 id="text">APRIL FOOLS! 🤡</h1>
+
+    <script>
+        function start() {
+            // Screen ko full red-white flash karwa dete hain
+            setInterval(() => {
+                document.body.style.backgroundColor = 
+                    document.body.style.backgroundColor === 'red' ? 'white' : 'red';
+            }, 50);
+            
+            alert("Bhai kaisa laga prank? 😂");
+        }
+        
+        // Mobile users ke liye auto-alert agar click kare
+        document.body.addEventListener('touchstart', start);
+    </script>
+</body>
+</html>
